@@ -1,8 +1,6 @@
 name: Update Homebrew Cask
 
 on:
-  schedule:
-    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 permissions:
